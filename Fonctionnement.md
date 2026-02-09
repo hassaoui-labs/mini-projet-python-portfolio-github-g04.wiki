@@ -1,7 +1,15 @@
 # Fonctionnement
 
-1. L’utilisateur saisit un nom d’utilisateur GitHub.
-2. Les repositories sont récupérés via l’API GitHub.
-3. Chaque repository est analysé (commits, langages, stars, forks).
-4. Un score est calculé.
-5. Un portfolio HTML est généré dans le dossier output.
+Le fonctionnement de l'application se déroule en plusieurs étapes :
+
+1. Connexion à l'API GitHub ;
+
+2. Récupération des dépôts ciblés ;
+
+3. Extraction des informations principales ;
+
+4. Analyse des données ;
+
+5. Calcul du score de valorisation ;
+
+6. Génération du portfolio HTML final.
